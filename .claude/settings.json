@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bundle exec:*)",
+      "Bash(bin/rails routes:*)",
+      "Bash(bin/rails db:seed)"
+    ]
+  }
+}
